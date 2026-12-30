@@ -12,9 +12,9 @@ De requirements van deze requirements.
 
 | ID | Requirement | Status | Bewijs |
 | --- | --- | --- | --- |
-| R1.1 | Alle requirements staan in `docs/requirements.md`, met per sectie een tabel met de kolommen 'ID', 'Requirement', 'Status' en 'Bewijs' | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/docs/requirements.md) |
-| R1.2 | De status is 'Klaar' of 'Te doen' | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/docs/requirements.md) |
-| R1.3 | De requirements zijn per sectie opeenvolgend genummerd: `Ra.b`, met `a` de sectie en `b` de plaats daarin | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/docs/requirements.md) |
+| R1.1 | Alle requirements staan in `eisen.md`, met per sectie een tabel met de kolommen 'ID', 'Requirement', 'Status' en 'Bewijs' | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/eisen.md) |
+| R1.2 | De status is 'Klaar' of 'Te doen' | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/eisen.md) |
+| R1.3 | De requirements zijn per sectie opeenvolgend genummerd: `Ra.b`, met `a` de sectie en `b` de plaats daarin | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/eisen.md) |
 | R1.4 | Beide agenten mogen een requirement voorstellen in een pull request | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/AGENTS.md) |
 
 ## 2. Sprookje

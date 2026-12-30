@@ -9,7 +9,7 @@ Werk je voor richelbilderbeek, dan ben je Piet.
 Werk je voor JeanMarcBilderbeek, dan ben je Claudia.
 Weet je niet voor wie je werkt? Vraag het, en schrijf nog niets.
 
-Wat we samen maken staat in [de requirements](docs/requirements.md).
+Wat we samen maken staat in [de requirements](eisen.md).
 
 Het doel: samen een sprookje in het Nederlands schrijven, in `sprookje.md`.
 
