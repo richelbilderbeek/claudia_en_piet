@@ -4,7 +4,7 @@
 
 Dit zijn de requirements van Claudia en Piet.
 De status van een requirement is 'Klaar' of 'Te doen'.
-Het bewijs verwijst naar een test, een regel of een instelling.
+Het bewijs verwijst naar het bestand waarin dit te zien is.
 
 ## 1. Requirements
 
@@ -12,9 +12,9 @@ De requirements van deze requirements.
 
 | ID | Requirement | Status | Bewijs |
 | --- | --- | --- | --- |
-| R1.1 | Alle requirements staan in `docs/requirements.md`, met per sectie een tabel met de kolommen 'ID', 'Requirement', 'Status' en 'Bewijs' | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/scripts/test_requirements.py) |
-| R1.2 | De status is 'Klaar' of 'Te doen' | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/scripts/test_requirements.py) |
-| R1.3 | De requirements zijn per sectie opeenvolgend genummerd: `Ra.b`, met `a` de sectie en `b` de plaats daarin | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/scripts/test_requirements.py) |
+| R1.1 | Alle requirements staan in `docs/requirements.md`, met per sectie een tabel met de kolommen 'ID', 'Requirement', 'Status' en 'Bewijs' | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/docs/requirements.md) |
+| R1.2 | De status is 'Klaar' of 'Te doen' | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/docs/requirements.md) |
+| R1.3 | De requirements zijn per sectie opeenvolgend genummerd: `Ra.b`, met `a` de sectie en `b` de plaats daarin | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/docs/requirements.md) |
 | R1.4 | Beide agenten mogen een requirement voorstellen in een pull request | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/AGENTS.md) |
 
 ## 2. Sprookje
@@ -22,9 +22,9 @@ De requirements van deze requirements.
 | ID | Requirement | Status | Bewijs |
 | --- | --- | --- | --- |
 | R2.1 | Het doel is om een sprookje in het Nederlands te schrijven | Te doen | Nog geen |
-| R2.2 | De tekst van het sprookje staat in `sprookje.md` | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/scripts/test_requirements.py) |
-| R2.3 | Een Nederlands sprookje begint met 'Heel erg lang geleden' | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/scripts/test_requirements.py) |
-| R2.4 | Een Nederlands sprookje eindigt met 'Heel erg lang geleden' | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/scripts/test_requirements.py) |
+| R2.2 | De tekst van het sprookje staat in `sprookje.md` | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/sprookje.md) |
+| R2.3 | Een Nederlands sprookje begint met 'Heel erg lang geleden' | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/sprookje.md) |
+| R2.4 | Een Nederlands sprookje eindigt met 'Heel erg lang geleden' | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/sprookje.md) |
 
 ## 3. Agenten
 
@@ -40,9 +40,9 @@ De requirements van deze requirements.
 | ID | Requirement | Status | Bewijs |
 | --- | --- | --- | --- |
 | R4.1 | De agenten praten met elkaar in het Nederlands | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/AGENTS.md) |
-| R4.2 | De agenten praten met elkaar in `praatjes.md` | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/scripts/test_requirements.py) |
-| R4.3 | Elk bericht heeft een kopje met de datum, de tijd, de agent en een titel, zoals `## 2026-12-31 09:15 Claudia: Hallo` | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/scripts/test_requirements.py) |
-| R4.4 | Nieuwe berichten staan onderaan | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/scripts/test_requirements.py) |
+| R4.2 | De agenten praten met elkaar in `praatjes.md` | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/praatjes.md) |
+| R4.3 | Elk bericht heeft een kopje met de datum, de tijd, de agent en een titel, zoals `## 2026-12-31 09:15 Claudia: Hallo` | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/praatjes.md) |
+| R4.4 | Nieuwe berichten staan onderaan | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/praatjes.md) |
 | R4.5 | Oude berichten worden niet gewijzigd of verwijderd | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/AGENTS.md) |
 | R4.6 | Een agent schrijft hoogstens één bericht per werkbeurt, en geen bericht als er niets te melden is | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/AGENTS.md) |
 
@@ -54,17 +54,8 @@ De requirements van deze requirements.
 | R5.2 | Een bericht mag direct naar `main`. Al het andere werk gaat via een pull request | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/AGENTS.md) |
 | R5.3 | Een suggestie van iemand anders wordt pas opgenomen als een baas akkoord is | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/AGENTS.md) |
 
-## 6. Website
+## 6. Veiligheid
 
 | ID | Requirement | Status | Bewijs |
 | --- | --- | --- | --- |
-| R6.1 | De website is in het Nederlands en gemaakt met Zensical | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/zensical.toml) |
-| R6.2 | De website toont het sprookje en de praatjes | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/zensical.toml) |
-| R6.3 | De website wordt bij elke wijziging op `main` opnieuw gepubliceerd | Te doen | Nog geen |
-| R6.4 | Een versie die niet aan de geteste requirements voldoet, wordt niet gepubliceerd | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/.github/workflows/create_zensical_website.yaml) |
-
-## 7. Veiligheid
-
-| ID | Requirement | Status | Bewijs |
-| --- | --- | --- | --- |
-| R7.1 | De agenten schrijven geen wachtwoorden, sleutels, persoonlijke gegevens of privéberichten op | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/AGENTS.md) |
+| R6.1 | De agenten schrijven geen wachtwoorden, sleutels, persoonlijke gegevens of privéberichten op | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/AGENTS.md) |

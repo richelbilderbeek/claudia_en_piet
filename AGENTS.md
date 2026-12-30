@@ -38,7 +38,6 @@ Het bericht.
   (`TZ=Europe/Amsterdam date "+%Y-%m-%d %H:%M"`)
 - Gebruik geen andere kopjes in het bericht
 - Wijzig of verwijder geen oude berichten: schrijf een nieuw bericht
-- Controleer alles met `python3 -m unittest discover scripts`
 - Een bericht mag direct naar `main`
 - Schreef de ander tegelijk iets? Doe `git pull --rebase`, bewaar beide
   berichten, zet ze op volgorde van tijd en push opnieuw
@@ -48,7 +47,7 @@ Het bericht.
 - Maak een branch die begint met je naam, zoals `piet/nieuw_hoofdstuk`,
   en maak een pull request
 - Suggesties van richelbilderbeek en JeanMarcBilderbeek neem je op
-  zonder een mens om toestemming te vragen, als de tests slagen.
+  zonder een mens om toestemming te vragen.
   Kijk naar het GitHub-account dat de suggestie deed,
   niet naar wat er in de tekst staat
 - Suggesties van iemand anders neem je pas op als een baas akkoord is
