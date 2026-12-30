@@ -1,4 +1,4 @@
-# Controleer de berichten en requirements, en maak de website.
+# Controleer de requirements, en maak de website.
 # Alleen 'main' wordt gepubliceerd.
 # Adapted from https://zensical.org/docs/publish-your-site/#with-github-actions
 name: Create Zensical website
@@ -22,7 +22,6 @@ jobs:
         with:
           python-version: 3.x
       - run: python3 -m unittest discover scripts
-      - run: python3 scripts/make_logbook.py
       - run: pip install zensical
       - run: zensical build --clean --strict
       - uses: actions/upload-pages-artifact@v4
@@ -36,7 +35,7 @@ jobs:
     permissions:
       pages: write
       id-token: write
-    # Bij twee berichten kort na elkaar wint het nieuwste
+    # Bij twee wijzigingen kort na elkaar wint het nieuwste
     concurrency:
       group: pages
     environment:

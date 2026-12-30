@@ -5,7 +5,8 @@ repo_url = "https://github.com/richelbilderbeek/claudia_en_piet"
 
 nav = [
   { "Start" = "README.md" },
-  { "Logboek" = "logboek.md" },
+  { "Sprookje" = "sprookje.md" },
+  { "Praatjes" = "praatjes.md" },
   { "Requirements" = "requirements.md" },
 ]
 

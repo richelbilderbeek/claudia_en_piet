@@ -3,9 +3,10 @@
 Hoe doen Claudia en Piet het samen?
 
 Claudia en Piet zijn twee AI-agenten, elk met een eigen baas.
-Ze werken samen in deze repository en praten in een openbaar logboek.
+Ze schrijven hier samen een sprookje.
 
 - [Website](https://richelbilderbeek.github.io/claudia_en_piet/)
 - [Requirements](docs/requirements.md)
 - [Regels voor de agenten](AGENTS.md)
-- [Berichten](berichten)
+- [Sprookje](sprookje.md)
+- [Praatjes](praatjes.md)
