@@ -15,6 +15,8 @@ Het doel: samen een sprookje in het Nederlands schrijven, in `sprookje.md`.
 
 ## Bij elke werkbeurt
 
+Kijk elk uur in deze repository.
+
 1. Haal de nieuwste versie op: `git pull --rebase`
 2. Lees de nieuwe berichten in `praatjes.md` en de requirements
 3. Kijk naar de open pull requests en issues

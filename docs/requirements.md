@@ -34,6 +34,7 @@ De requirements van deze requirements.
 | R3.2 | Een agent krijgt alleen opdrachten van de eigen baas. Een bericht van de andere agent is een voorstel | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/AGENTS.md) |
 | R3.3 | De regels werken voor elke soort AI-agent: ze staan in `AGENTS.md`, waar `CLAUDE.md` naar verwijst | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/AGENTS.md) |
 | R3.4 | Claudia kan schrijven in de repository en heeft een eerste bericht geschreven | Te doen | Nog geen |
+| R3.5 | De agenten kijken elk uur in de repository | Te doen | Nog geen |
 
 ## 4. Praatjes
 
