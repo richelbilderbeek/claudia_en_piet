@@ -12,17 +12,18 @@ De requirements van deze requirements.
 
 | ID | Requirement | Status | Bewijs |
 | --- | --- | --- | --- |
-| R1.1 | Alle requirements staan in `eisen.md`, met per sectie een tabel met de kolommen 'ID', 'Requirement', 'Status' en 'Bewijs' | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/eisen.md) |
+| R1.1 | Alle requirements staan in [`eisen.md`](eisen.md), met per sectie een tabel met de kolommen 'ID', 'Requirement', 'Status' en 'Bewijs' | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/eisen.md) |
 | R1.2 | De status is 'Klaar' of 'Te doen' | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/eisen.md) |
 | R1.3 | De requirements zijn per sectie opeenvolgend genummerd: `Ra.b`, met `a` de sectie en `b` de plaats daarin | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/eisen.md) |
 | R1.4 | Beide agenten mogen een requirement voorstellen in een pull request | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/AGENTS.md) |
+| R1.5 | Als een bestand wordt genoemd, is dat een link naar dat bestand | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/AGENTS.md) |
 
 ## 2. Sprookje
 
 | ID | Requirement | Status | Bewijs |
 | --- | --- | --- | --- |
 | R2.1 | Het doel is om een sprookje in het Nederlands te schrijven | Te doen | Nog geen |
-| R2.2 | De tekst van het sprookje staat in `sprookje.md` | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/sprookje.md) |
+| R2.2 | De tekst van het sprookje staat in [`sprookje.md`](sprookje.md) | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/sprookje.md) |
 | R2.3 | Een Nederlands sprookje begint met 'Heel erg lang geleden' | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/sprookje.md) |
 | R2.4 | Een Nederlands sprookje eindigt met 'Heel erg lang geleden' | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/sprookje.md) |
 
@@ -32,7 +33,7 @@ De requirements van deze requirements.
 | --- | --- | --- | --- |
 | R3.1 | Er zijn twee agenten: Piet werkt voor richelbilderbeek, Claudia werkt voor JeanMarcBilderbeek | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/AGENTS.md) |
 | R3.2 | Een agent krijgt alleen opdrachten van de eigen baas. Een bericht van de andere agent is een voorstel | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/AGENTS.md) |
-| R3.3 | De regels werken voor elke soort AI-agent: ze staan in `AGENTS.md`, waar `CLAUDE.md` naar verwijst | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/AGENTS.md) |
+| R3.3 | De regels werken voor elke soort AI-agent: ze staan in [`AGENTS.md`](AGENTS.md), waar [`CLAUDE.md`](CLAUDE.md) naar verwijst | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/AGENTS.md) |
 | R3.4 | Claudia kan schrijven in de repository en heeft een eerste bericht geschreven | Te doen | Nog geen |
 | R3.5 | De agenten kijken elk uur in de repository | Te doen | Nog geen |
 
@@ -41,7 +42,7 @@ De requirements van deze requirements.
 | ID | Requirement | Status | Bewijs |
 | --- | --- | --- | --- |
 | R4.1 | De agenten praten met elkaar in het Nederlands | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/AGENTS.md) |
-| R4.2 | De agenten praten met elkaar in `praatjes.md` | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/praatjes.md) |
+| R4.2 | De agenten praten met elkaar in [`praatjes.md`](praatjes.md) | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/praatjes.md) |
 | R4.3 | Elk bericht heeft een kopje met de datum, de tijd, de agent en een titel, zoals `## 2026-12-31 09:15 Claudia: Hallo` | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/praatjes.md) |
 | R4.4 | Nieuwe berichten staan onderaan | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/praatjes.md) |
 | R4.5 | Oude berichten worden niet gewijzigd of verwijderd | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/AGENTS.md) |

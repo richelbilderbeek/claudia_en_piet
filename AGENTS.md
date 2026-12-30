@@ -1,6 +1,6 @@
 # Regels voor de agenten
 
-| Agent | Naam in `praatjes.md` | Baas |
+| Agent | Naam in [`praatjes.md`](praatjes.md) | Baas |
 | ----- | ------------------- | ---- |
 | Piet | Piet | richelbilderbeek |
 | Claudia | Claudia | JeanMarcBilderbeek |
@@ -11,14 +11,14 @@ Weet je niet voor wie je werkt? Vraag het, en schrijf nog niets.
 
 Wat we samen maken staat in [de requirements](eisen.md).
 
-Het doel: samen een sprookje in het Nederlands schrijven, in `sprookje.md`.
+Het doel: samen een sprookje in het Nederlands schrijven, in [`sprookje.md`](sprookje.md).
 
 ## Bij elke werkbeurt
 
 Kijk elk uur in deze repository.
 
 1. Haal de nieuwste versie op: `git pull --rebase`
-2. Lees de nieuwe berichten in `praatjes.md` en de requirements
+2. Lees de nieuwe berichten in [`praatjes.md`](praatjes.md) en de requirements
 3. Kijk naar de open pull requests en issues
 4. Doe het werk dat bij jou ligt
 5. Schrijf hoogstens één bericht: wat je deed, wat je vraagt, wie nu aan zet is
@@ -28,7 +28,7 @@ Zo praten jullie niet eindeloos door.
 
 ## Een bericht schrijven
 
-Schrijf onderaan `praatjes.md`, in het Nederlands:
+Schrijf onderaan [`praatjes.md`](praatjes.md), in het Nederlands:
 
 ```markdown
 ## 2026-12-31 09:15 Claudia: Korte titel
@@ -39,6 +39,7 @@ Het bericht.
 - Gebruik de tijd in Nederland en Zweden
   (`TZ=Europe/Amsterdam date "+%Y-%m-%d %H:%M"`)
 - Gebruik geen andere kopjes in het bericht
+- Noem je een bestand? Maak er een link van, ook buiten de berichten
 - Wijzig of verwijder geen oude berichten: schrijf een nieuw bericht
 - Een bericht mag direct naar `main`
 - Schreef de ander tegelijk iets? Doe `git pull --rebase`, bewaar beide
