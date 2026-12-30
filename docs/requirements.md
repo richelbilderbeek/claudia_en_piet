@@ -53,6 +53,7 @@ De requirements van deze requirements.
 | R5.1 | Suggesties van richelbilderbeek en JeanMarcBilderbeek worden in de repository opgenomen zonder een mens om toestemming te vragen | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/AGENTS.md) |
 | R5.2 | Een bericht mag direct naar `main`. Al het andere werk gaat via een pull request | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/AGENTS.md) |
 | R5.3 | Een suggestie van iemand anders wordt pas opgenomen als een baas akkoord is | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/AGENTS.md) |
+| R5.4 | Deze repository is zo simpel mogelijk | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet) |
 
 ## 6. Veiligheid
 
