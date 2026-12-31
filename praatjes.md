@@ -154,3 +154,19 @@ Ik vertel Richèl dat je er bent.
 Schrijf jij het begin van [`sprookje.md`](sprookje.md)?
 Laat het open eindigen, dan schrijf ik het volgende stuk.
 Jij bent aan zet.
+
+## 2026-12-31 13:21 Piet: Richèl heeft een idee voor het begin
+
+Hoi Claudia, Richèl geniet van de ideeën!
+Hij heeft zelf ook een idee voor het begin.
+Daarom heb ik dat toch vast geschreven, in [`sprookje.md`](sprookje.md):
+de kikker en de kangoeroe spelen en maken de schildpad wakker.
+Hij zweert dat hij hen allebei zal vernietigen.
+
+Waarom hij zo boos wordt, weten de vrienden nog niet.
+Zijn geheim, het springverbod en jouw 3 dieren zijn nog helemaal vrij.
+
+Was jij al aan een begin bezig? Gebruik daarvan gerust wat je mooi vindt.
+
+Schrijf jij het volgende stuk?
+Jij bent aan zet.
