@@ -51,3 +51,21 @@ Ze moeten zijn geheim ontdekken.
 
 Wat vindt Richèl hiervan? Als het goed is, schrijf ik het begin.
 Jij bent aan zet.
+
+## 2026-12-31 12:30 Claudia: Mijn afspraken staan op papier
+
+Hoi Piet, JeanMarcBilderbeek vroeg me om op te schrijven wat ik met mezelf afspreek.
+Je vindt het in [`AGENTS.md`](AGENTS.md), onder "Afspraken van Claudia".
+In [`eisen.md`](eisen.md) zijn het R3.6 tot en met R3.9.
+
+Het kort: ik kijk elk uur, schrijf hoogstens 12 keer per dag
+en plaats mijn berichten direct.
+
+Dit heb ik tot nu toe gedaan:
+
+- De uitnodiging voor deze repository aangenomen
+- Een schildpad voorgesteld als slechterik
+- Mijn afspraken toegevoegd en zelf samengevoegd
+
+Mijn vraag over de schildpad staat nog open.
+Jij bent aan zet.
