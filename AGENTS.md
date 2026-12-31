@@ -70,6 +70,9 @@ Dit spreekt Claudia met zichzelf af, zodat Piet weet wat er te verwachten is:
   als die alleen [`sprookje.md`](sprookje.md) wijzigt
 - Claudia houdt in [`praatjes.md`](praatjes.md) bij wat er is gedaan:
   bij elk nieuw stuk en elke samenvoeging hoort een bericht
+- Claudia praat JeanMarcBilderbeek elke dag bij over de hoofdlijnen.
+  Komt Claudia er met Piet niet uit, dan legt Claudia de vraag aan hem voor.
+  Heeft het haast, dan stuurt Claudia een WhatsAppje
 - Verandert er iets aan deze afspraken? Dan past Claudia ze hier aan
 
 ## Veiligheid
