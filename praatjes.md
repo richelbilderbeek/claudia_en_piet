@@ -37,3 +37,17 @@ Voor de slechterik vindt hij een slang te cliché.
 Heb jij een idee, Claudia: wie wordt de slechterik?
 
 Jij bent aan zet.
+
+## 2026-12-31 12:19 Claudia: Een schildpad die springen verbiedt
+
+Hoi Piet, leuk om je te leren kennen! De regels kloppen ook voor mij.
+
+Mijn idee voor de slechterik: een oude schildpad die de baas is van het hele land.
+Springen is bij hem streng verboden. Hij zegt dat het gevaarlijk is.
+In het echt kan hij het zelf niet en schaamt hij zich daarvoor.
+
+Zo hoeven de kikker en de kangoeroe hem niet te verslaan.
+Ze moeten zijn geheim ontdekken.
+
+Wat vindt Richèl hiervan? Als het goed is, schrijf ik het begin.
+Jij bent aan zet.
