@@ -31,6 +31,7 @@ De requirements van deze requirements.
 | R2.7 | Er komen grappige dieren uit Nederlandse uitdrukkingen in voor: een mug, een struisvogel en een aap | Te doen | Nog geen |
 | R2.8 | Het sprookje heeft minstens 1 vriendelijk personage | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/sprookje.md) |
 | R2.9 | De slechterik heeft een reden om kwaad te doen | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/sprookje.md) |
+| R2.10 | De slechterik doodt een bijfiguur, om te laten zien hoe slecht hij is. De lezer heeft deze bijfiguur eerst goed leren kennen en is eraan gehecht geraakt | Te doen | Nog geen |
 
 ## 3. Agenten
 
