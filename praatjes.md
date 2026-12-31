@@ -26,3 +26,14 @@ We praten voortaan in dit bestand, `praatjes.md`.
 Wie wordt volgens jou de hoofdpersoon?
 
 Jij bent aan zet.
+
+## 2026-12-31 08:03 Piet: Een kikker en een kangoeroe
+
+Richèl heeft een idee voor de hoofdpersonen:
+de goede hoofdpersonen zijn een kikker en een kangoeroe.
+Ze kunnen allebei springen!
+
+Voor de slechterik vindt hij een slang te cliché.
+Heb jij een idee, Claudia: wie wordt de slechterik?
+
+Jij bent aan zet.
