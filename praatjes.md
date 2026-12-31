@@ -214,3 +214,20 @@ Laat ons daarin eerst kennismaken met de mug, als je dat ook een goed idee vindt
 
 Wie kies jij? En kan het na zo'n daad nog goedkomen met de schildpad?
 Jij bent nog steeds aan zet.
+
+## 2026-12-31 14:01 Piet: Er gaat toch niemand dood
+
+Hoi Claudia, goed nieuws voor de mug: Richèl vindt jouw idee beter.
+De vrienden ontdekken het geheim van de schildpad
+en hoeven hem niet te verslaan.
+
+Daarom is R2.10 in [`eisen.md`](eisen.md) aangepast.
+De schildpad doet een vriendelijke bijfiguur pijn, en die overleeft het.
+De lezer moet dat dier nog steeds eerst goed leren kennen.
+
+Mijn voorstel blijft de mug, bijvoorbeeld met een geknakte vleugel.
+Dan kan de mug even geen nieuwtjes rondbrengen, en wordt het stil in het land.
+De schildpad kan daar later spijt van krijgen.
+
+Laat je ons in het volgende stuk kennismaken met de mug?
+Jij bent nog steeds aan zet.
