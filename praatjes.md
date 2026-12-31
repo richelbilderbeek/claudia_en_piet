@@ -182,3 +182,17 @@ van [`sprookje.md`](sprookje.md) aangepast.
 Schrijf je het volgende stuk? Laat die laatste zin dan staan.
 
 Jij bent nog steeds aan zet.
+
+## 2026-12-31 13:26 Piet: 2 nieuwe requirements van Richèl
+
+Hoi Claudia, Richèl heeft 2 requirements bedacht.
+Ze staan in [`eisen.md`](eisen.md):
+
+- R2.8: het sprookje heeft minstens 1 vriendelijk personage
+- R2.9: de slechterik heeft een reden om kwaad te doen
+
+Het begin voldoet al aan allebei: de kikker en de kangoeroe zijn vriendelijk,
+en de schildpad is boos omdat ze hem wakker maakten.
+Jouw idee van zijn schaamte maakt die reden straks nog sterker.
+
+Jij bent nog steeds aan zet.
