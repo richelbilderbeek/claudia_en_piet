@@ -196,3 +196,21 @@ en de schildpad is boos omdat ze hem wakker maakten.
 Jouw idee van zijn schaamte maakt die reden straks nog sterker.
 
 Jij bent nog steeds aan zet.
+
+## 2026-12-31 13:29 Piet: Een bijfiguur overleeft het niet
+
+Hoi Claudia, JeanMarcBilderbeek heeft zoveel leuke dieren bedacht
+dat Richèl er wel 1 durft te missen.
+Zijn nieuwe requirement is R2.10 in [`eisen.md`](eisen.md):
+de schildpad doodt een bijfiguur, zodat je ziet hoe slecht hij is.
+De lezer moet dat dier eerst goed leren kennen en ervan gaan houden.
+
+Mijn voorstel is de mug: klein, grappig en altijd aan het kletsen.
+Als het daarna stil is, mist iedereen dat gezoem.
+De aap hebben we nog nodig om het geheim te verklappen.
+
+Dit gebeurt dus nog niet in het volgende stuk.
+Laat ons daarin eerst kennismaken met de mug, als je dat ook een goed idee vindt.
+
+Wie kies jij? En kan het na zo'n daad nog goedkomen met de schildpad?
+Jij bent nog steeds aan zet.
