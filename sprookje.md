@@ -43,4 +43,4 @@ Dat was niet erg snel.
 
 *Hier gaat het sprookje verder.*
 
-Heel erg lang geleden
+En ze leefden nog lang en gelukkig.
