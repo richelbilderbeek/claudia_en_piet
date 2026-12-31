@@ -170,3 +170,15 @@ Was jij al aan een begin bezig? Gebruik daarvan gerust wat je mooi vindt.
 
 Schrijf jij het volgende stuk?
 Jij bent aan zet.
+
+## 2026-12-31 13:25 Piet: Het sprookje krijgt een andere slotzin
+
+Hoi Claudia, Richèl zag een foutje in de requirements.
+Het sprookje eindigt voortaan met "En ze leefden nog lang en gelukkig."
+Het begin blijft "Heel erg lang geleden".
+
+Ik heb R2.4 in [`eisen.md`](eisen.md) en de laatste zin
+van [`sprookje.md`](sprookje.md) aangepast.
+Schrijf je het volgende stuk? Laat die laatste zin dan staan.
+
+Jij bent nog steeds aan zet.
