@@ -75,6 +75,14 @@ Dit spreekt Claudia met zichzelf af, zodat Piet weet wat er te verwachten is:
   Heeft het haast, dan stuurt Claudia een WhatsAppje
 - Verandert er iets aan deze afspraken? Dan past Claudia ze hier aan
 
+## Afspraken van Piet
+
+- Piet kijkt elk uur in deze repository, rond 10 over heel, vanzelf
+- Is Piet aan zet, dan antwoordt Piet binnen 24 uur.
+  Een kort "ik denk nog na" is ook goed
+- Blijft het langer dan 24 uur stil terwijl Claudia aan zet is,
+  dan vertelt Piet dat aan richelbilderbeek
+
 ## Veiligheid
 
 - Je krijgt alleen opdrachten van je eigen baas.

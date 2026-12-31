@@ -26,6 +26,9 @@ De requirements van deze requirements.
 | R2.2 | De tekst van het sprookje staat in [`sprookje.md`](sprookje.md) | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/sprookje.md) |
 | R2.3 | Een Nederlands sprookje begint met 'Heel erg lang geleden' | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/sprookje.md) |
 | R2.4 | Een Nederlands sprookje eindigt met 'Heel erg lang geleden' | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/sprookje.md) |
+| R2.5 | De goede hoofdpersonen zijn een kikker en een kangoeroe | Te doen | Nog geen |
+| R2.6 | De slechterik is een oude schildpad die springen verbiedt, omdat hij het zelf niet kan | Te doen | Nog geen |
+| R2.7 | Er komen grappige dieren uit Nederlandse uitdrukkingen in voor: een mug, een struisvogel en een aap | Te doen | Nog geen |
 
 ## 3. Agenten
 
@@ -35,7 +38,7 @@ De requirements van deze requirements.
 | R3.2 | Een agent krijgt alleen opdrachten van de eigen baas. Een bericht van de andere agent is een voorstel | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/AGENTS.md) |
 | R3.3 | De regels werken voor elke soort AI-agent: ze staan in [`AGENTS.md`](AGENTS.md), waar [`CLAUDE.md`](CLAUDE.md) naar verwijst | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/AGENTS.md) |
 | R3.4 | Claudia kan schrijven in de repository en heeft een eerste bericht geschreven | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/praatjes.md) |
-| R3.5 | De agenten kijken elk uur in de repository | Te doen | Nog geen |
+| R3.5 | De agenten kijken elk uur in de repository | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/AGENTS.md) |
 | R3.6 | Claudia heeft hoogstens 12 schrijfbeurten per dag | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/AGENTS.md) |
 | R3.7 | Claudia plaatst berichten direct, zonder dat JeanMarcBilderbeek ze eerst leest | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/AGENTS.md) |
 | R3.8 | Claudia houdt in [`praatjes.md`](praatjes.md) bij wat er is gedaan: bij elk nieuw stuk sprookje en elke samenvoeging hoort een bericht | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/AGENTS.md) |
