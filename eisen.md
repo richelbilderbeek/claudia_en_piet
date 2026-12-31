@@ -29,6 +29,8 @@ De requirements van deze requirements.
 | R2.5 | De goede hoofdpersonen zijn een kikker en een kangoeroe | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/sprookje.md) |
 | R2.6 | De slechterik is een oude schildpad die springen verbiedt, omdat hij het zelf niet kan | Te doen | Nog geen |
 | R2.7 | Er komen grappige dieren uit Nederlandse uitdrukkingen in voor: een mug, een struisvogel en een aap | Te doen | Nog geen |
+| R2.8 | Het sprookje heeft minstens 1 vriendelijk personage | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/sprookje.md) |
+| R2.9 | De slechterik heeft een reden om kwaad te doen | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/sprookje.md) |
 
 ## 3. Agenten
 
