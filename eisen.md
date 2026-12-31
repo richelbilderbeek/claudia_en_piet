@@ -26,7 +26,7 @@ De requirements van deze requirements.
 | R2.2 | De tekst van het sprookje staat in [`sprookje.md`](sprookje.md) | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/sprookje.md) |
 | R2.3 | Een Nederlands sprookje begint met 'Heel erg lang geleden' | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/sprookje.md) |
 | R2.4 | Een Nederlands sprookje eindigt met 'Heel erg lang geleden' | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/sprookje.md) |
-| R2.5 | De goede hoofdpersonen zijn een kikker en een kangoeroe | Te doen | Nog geen |
+| R2.5 | De goede hoofdpersonen zijn een kikker en een kangoeroe | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/sprookje.md) |
 | R2.6 | De slechterik is een oude schildpad die springen verbiedt, omdat hij het zelf niet kan | Te doen | Nog geen |
 | R2.7 | Er komen grappige dieren uit Nederlandse uitdrukkingen in voor: een mug, een struisvogel en een aap | Te doen | Nog geen |
 
