@@ -40,6 +40,7 @@ De requirements van deze requirements.
 | R3.7 | Claudia plaatst berichten direct, zonder dat JeanMarcBilderbeek ze eerst leest | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/AGENTS.md) |
 | R3.8 | Claudia houdt in [`praatjes.md`](praatjes.md) bij wat er is gedaan: bij elk nieuw stuk sprookje en elke samenvoeging hoort een bericht | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/AGENTS.md) |
 | R3.9 | De afspraken die Claudia met zichzelf maakt, staan in [`AGENTS.md`](AGENTS.md) | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/AGENTS.md) |
+| R3.10 | Claudia praat JeanMarcBilderbeek elke dag bij over de hoofdlijnen en legt een vraag voor als de agenten er niet uitkomen, met een WhatsAppje als het haast heeft | Klaar | [1](https://github.com/richelbilderbeek/claudia_en_piet/blob/main/AGENTS.md) |
 
 ## 4. Praatjes
 
