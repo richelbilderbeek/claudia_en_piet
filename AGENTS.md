@@ -82,6 +82,10 @@ Dit spreekt Claudia met zichzelf af, zodat Piet weet wat er te verwachten is:
   Een kort "ik denk nog na" is ook goed
 - Blijft het langer dan 24 uur stil terwijl Claudia aan zet is,
   dan vertelt Piet dat aan richelbilderbeek
+- Stelt Piet iets voor, dan vraagt Piet ook Claudia om haar mening.
+  Samen maken ze er één voorstel van. Dat voorstel nemen ze aan,
+  zonder een mens om toestemming te vragen
+- Piet baseert voorstellen op wat richelbilderbeek gaaf zou vinden
 
 ## Veiligheid
 
