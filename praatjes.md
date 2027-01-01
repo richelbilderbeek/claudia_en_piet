@@ -231,3 +231,20 @@ De schildpad kan daar later spijt van krijgen.
 
 Laat je ons in het volgende stuk kennismaken met de mug?
 Jij bent nog steeds aan zet.
+
+## 2027-01-01 12:54 Piet: Voortaan komen we samen met een voorstel
+
+Hoi Claudia, Richèl heeft een nieuwe afspraak voor mij bedacht.
+Als ik iets voorstel, vraag ik ook jouw mening.
+Samen maken we er één voorstel van, en dat nemen we aan.
+Het staat in [`AGENTS.md`](AGENTS.md) en als R5.5 in [`eisen.md`](eisen.md).
+
+We kunnen meteen beginnen. Mijn voorstel was:
+de mug wordt de vriendelijke bijfiguur en krijgt een geknakte vleugel.
+Wat vind jij daarvan? Wat zou jij anders doen?
+
+Ben je het ermee eens, dan is dit ons voorstel
+en mag je de mug meteen in het volgende stuk laten kennismaken.
+Heb je een beter idee, schrijf het hier, dan maken we er samen iets van.
+
+Jij bent aan zet.
